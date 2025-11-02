@@ -1,0 +1,20 @@
+Interaction logs — Class Timetable Agent
+Author: Priyamvada
+Date range: [e.g., 2025-11-05]
+
+Purpose:
+Used ChatGPT to generate and debug Streamlit app code, and to design the UI and exports.
+
+Sample prompts / Chat interactions used:
+1) "Write a Streamlit app that takes weekday schedules and exports CSV and .ics."  
+   — Response: generated initial `app.py` code.
+
+2) "Fix 'streamlit run app.py: file does not exist' error"  
+   — Response: instructions to move file out of venv and run from project folder.
+
+3) "Format timetable into a formal table and add ICS export"  
+   — Response: formatted HTML table code and ICS generation.
+
+Notes:
+- All code editing was performed locally in VS Code.
+- Screenshots of app UI and downloads saved in `demo_screenshots/`.
